@@ -1,5 +1,5 @@
 {
-  "name": "@inkdropapp/mcp-server",
+  "name": "@iflow-mcp/inkdropapp-mcp-server",
   "version": "1.2.0",
   "description": "Inkdrop Model Context Protocol Server",
   "bin": {
